@@ -1,0 +1,7 @@
+manifest: {
+  name: 'Establecimientos de Salud Cercanos',
+  short_name: 'Salud Cerca',
+  description: 'Encuentra establecimientos de salud vigentes cerca de ti',
+  author: 'Felipe Garrido C.',
+  theme_color: '#2563eb'
+}
